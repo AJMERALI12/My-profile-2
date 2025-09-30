@@ -1,0 +1,145 @@
+*{
+    max-width: none;
+    padding: 0;
+    background-color: none;
+
+    
+}
+fieldset{
+             background-image:linear-gradient(to right, red, yellow,  blueviolet);
+            color: black;
+            border: 10px solid black;
+           
+        border-radius: 5px;
+        border-top-left-radius: 5px;
+        border-inline-color: blue;
+        border-inline-end-color: rgb(228, 141, 12);
+        border-inline-start-style: aqua;
+        border-top-color: blueviolet;
+        border-bottom-color: brown;
+
+        }
+img{
+   
+    max-width: 400px;object-fit: cover;
+    vertical-align: middle;
+    margin-left: 2px;
+
+}
+
+.wrapper{
+    margin-left: 0%;
+    margin-top: 5px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border:solid black 2px;
+     background-image:linear-gradient(to right, red, yellow,  blueviolet);
+    padding:0 15px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-around;
+    gap:5rem;
+    
+}
+.intro{
+    flex:1;
+}
+button{
+    background-color: pink;
+    font-size: medium;
+
+
+    border-radius: 20px;
+}
+.wrapper{
+    margin-left: 0%;
+    margin-top: 5px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 20px;
+    border:solid black 2px;
+    background-color: rgb(75, 75, 78);
+    padding:0 15px;
+    display:flex;
+    flex-wrap:wrap;
+    
+    justify-content:space-around;
+    gap:5rem;
+    display: flex;
+
+}
+.text{
+    overflow-x: auto;
+}
+.text::-webkit-scrollbar{
+display: none;
+   
+}
+.wrapper img{
+ 
+    
+    border:solid black 5px;
+    border-top-color: blueviolet;
+    border-left-color:rgb(53, 9, 251) ;
+    border-right-color:black ;
+    border-bottom-color: brown ;
+    border-radius: 100px;
+
+}
+
+.footer {
+    display: flex;
+    background-image: linear-gradient(to right, red, yellow,  blueviolet);
+    color: white;
+    padding: 10px;
+    font-size: large;
+    border-top: solid black 5px;
+    border-bottom: solid black 5px;
+    border-left: solid black 5px;
+    border-right: solid black 5px;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+
+}
+
+.footer h2{
+    margin: 100px;
+    margin-left: 50px;
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
+
+.socal-icon button{
+ 
+    font-size: xx-large;
+    border-radius: 50px;
+    
+    margin: 100px;
+    margin-left: 50px;
+    padding: 10px;
+}
+.card{
+    width: 300px;
+    height: 300px;
+    border: solid black 2px;
+    align-items: right;
+    margin-top: 50px;
+    box-shadow: 2px salmon;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+   
+    background-image: linear-gradient(to right, red, yellow,  blueviolet);
+    padding: 10px;
+
+  justify-content: flex-end; /* Horizontal axis par end me karega */
+  align-items: flex-end; 
+}
+
+
+.card textarea{
+    border-radius: 10px;
+    font-size: 20px;
+    width: 280px;
+    height: 100px;
+    position: relative;
+}
